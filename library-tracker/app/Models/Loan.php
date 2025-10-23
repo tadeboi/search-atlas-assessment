@@ -14,7 +14,9 @@ class Loan extends Model
         'user_id',
         'loaned_at',
         'returned_at',
+        'due_at',
     ];
+    
 
     protected $casts = [
         'loaned_at'   => 'datetime',
